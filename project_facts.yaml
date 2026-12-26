@@ -1,0 +1,39 @@
+# Your source of truth for project experience. Add only work you actually did.
+# Detailed prose is welcome: YAML's | preserves paragraphs and line breaks.
+# Resume and application drafts may use stated facts; they must not invent
+# metrics, ownership, technologies, or results that are absent here.
+
+version: 1
+projects: []
+
+# Copy this shape under `projects` for each project. Replace all placeholders.
+# Evidence can be a repository link, document, demo, or note pointing to where
+# you can confirm a claim. Leave it empty if you have no artifact; do not make
+# one up. Keep private links local unless you choose to share them later.
+#
+#   - id: unique-project-id
+#     title: Project name
+#     dates: "YYYY-MM to YYYY-MM"  # or "ongoing"
+#     role: Your actual role
+#     team_size: null  # number, if known
+#     summary: |
+#       Explain the problem, who it served, and what the project did.
+#     technologies: []
+#     contributions:
+#       - statement: A specific thing you personally built or changed.
+#         evidence: []
+#     technical_decisions:
+#       - decision: What you chose.
+#         reason: Why you chose it.
+#         tradeoff: What it cost or limited.
+#     challenges:
+#       - problem: What went wrong or was difficult.
+#         response: What you did about it.
+#         outcome: What happened afterward.
+#     outcomes:
+#       - statement: A concrete result you can support.
+#         metric: null  # optional; include a number only if known
+#         evidence: []
+#     links: []
+#     interview_notes: |
+#       Add detail you would want to remember when explaining this project.

@@ -1,0 +1,50 @@
+# Fill in preferences before running discovery. Empty lists and null values mean
+# "no preference supplied"; they should not be interpreted as disqualifiers.
+
+target_domains: ["software developer", "backend developer", "systems software engineer", "applied ai", "agentic ai"]
+tracks: [industry, research]
+opportunity_types: [internship]  # both tracks contain internships
+skills: []  # skills you can support with evidence from your work
+
+eligibility:
+  degree_level: null  # e.g. undergraduate, masters, doctoral
+  graduation_year: null
+  start_preferences:
+    include_immediate: true  # include roles open to someone who can join now
+    terms:
+      - season: summer
+        year: 2027
+    date_windows: []  # optional exact ranges: [{earliest: DD-MM-YYYY, latest: DD-MM-YYYY}]
+  duration_weeks:
+    min: null
+    max: null
+
+location_preferences:
+  home_country: India  # needed to distinguish domestic from international roles
+  cities: [Noida, Bengaluru, Delhi, Gurgaon]  # preferred cities
+  countries: [India]  # preferred countries
+  include_other_countries: true  # consider international listings too
+  domestic_work_modes: [remote]
+  international_work_modes: [remote]  # other countries are eligible only if remote
+
+exclude_keywords: [Frontend, UI, UX]  # matching will be case-insensitive
+
+# Add public listing pages, feeds, trackers, or lab sites. The track marks
+# which pipeline should initially inspect a source; individual listings are
+# still classified and validated before storage.
+seed_sources: []
+# Example entry:
+#   - url: https://example.org/opportunities
+#     track: research
+#     source_type: auto  # auto, html, rss, json, or browser
+
+# Optional inputs for later, user-initiated resume and application workflows.
+resume_pdf: null
+project_facts_file: null
+
+# A scheduler will use this only after its frequency and host are configured.
+schedule:
+  enabled: false
+  timezone: Asia/Kolkata
+  frequency: null  # daily, weekly, or custom
+  cron_expression: null  # for custom: five fields, e.g. "0 9 * * 1-5"
